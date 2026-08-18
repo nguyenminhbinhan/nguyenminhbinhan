@@ -1,28 +1,49 @@
-👋 Xin chào, tôi là Nguyễn Minh Bình An
+# 👋 Xin chào, tôi là Nguyễn Minh Bình An
 
-🧑‍💻 Giới thiệu
-- 💼 Lập trình viên / Sinh viên CNTT  
-- 🌱 Quan tâm đến AI, Web Development, và Open Source  
-- 🎯 Mục tiêu: xây dựng sản phẩm hữu ích cho cộng đồng  
+## 🧑‍💻 Giới thiệu
 
-🛠️ Kỹ năng
-- Ngôn ngữ: Python, JavaScript, C++  
-- Framework: React, Node.js, Django  
-- Công cụ: Git, Docker, VSCode  
+- 🎓 Đã hoàn thành chương trình đào tạo Kỹ sư ngành Công nghệ thông tin tại Đại học Kiến trúc Đà Nẵng
+- 💻 Có kinh nghiệm thực hiện các dự án Web, Backend, Mobile và IoT
+- 📱 Đã phát triển ứng dụng Android bằng Kotlin và thiết kế UI/UX với Figma
+- 🌱 Quan tâm đến phát triển phần mềm và luôn chủ động học hỏi công nghệ mới
+- 🎯 Định hướng phát triển chuyên môn thông qua các dự án thực tế
 
-🚀 Dự án nổi bật
-- [Project A](https://github.com/nguyenminhbinhan/projectA): Ứng dụng web quản lý công việc  
-- [Project B](https://github.com/nguyenminhbinhan/projectB): API cho chatbot AI  
+### 💻 Ngôn ngữ
+- JavaScript
+- TypeScript
+- Kotlin
+- PHP
+- C/C++
+- SQL
 
-📊 Thống kê GitHub
-![An's GitHub stats](https://github-readme-stats.vercel.app/api?username=nguyenminhbinhan&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nguyenminhbinhan&layout=compact&theme=radical)  
+### 🌐 Frontend
+- Vue 3
+- Pinia
+- Tailwind CSS
+- Axios
+- React
 
-📫 Liên hệ
-- Email: annguyen020403@gmail.com  
-- LinkedIn: [linkedin.com/in/nguyenminhbinhan](https://linkedin.com/in/nguyenminhbinhan)  
-- Portfolio: [nguyenminhbinhan.dev](https://nguyenminhbinhan.dev)  
+### ⚙️ Backend
+- NestJS
+- Node.js
+- Laravel
+- PHP
+- Prisma ORM
+- JWT
+- REST API
+- Multer
 
----
+### 🗄️ Database & Realtime
+- MySQL
+- Redis
+- SQL Server
+- Socket.IO
+- WebSocket
 
-✨ *Cảm ơn bạn đã ghé thăm profile của tôi!*
+### 🔧 Công cụ
+- Git
+- GitHub
+- Docker
+- MySQL Workbench
+- Postman
+- Figma
