@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nguyenminhbinhan"><img src="assets/avengers/file.svg" alt="Bình An · @nguyenminhbinhan · Friendly Neighbor · 315 đóng góp · Fullstack  •  Mobile  •  IoT" width="100%" /></a>
+  <a href="https://github.com/nguyenminhbinhan"><img src="assets/avengers/file.svg" alt="Bình An · @nguyenminhbinhan · Friendly Neighbor · 316 đóng góp · Fullstack  •  Mobile  •  IoT" width="100%" /></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nguyenminhbinhan?tab=overview#year-list-container"><img src="assets/avengers/nyc.svg" alt="Manhattan về đêm · 311 đóng góp trong 12 tháng qua." width="100%" /></a>
+  <a href="https://github.com/nguyenminhbinhan?tab=overview#year-list-container"><img src="assets/avengers/nyc.svg" alt="Manhattan về đêm · 312 đóng góp trong 12 tháng qua." width="100%" /></a>
 </p>
 
 <p align="center">
