@@ -1,4 +1,4 @@
-name: Konoha sky
+name: Profile sky clock
 on:
   schedule:
     # Five minutes after 05:00, 11:00, 17:00 and 19:00 in Vietnam.
@@ -18,16 +18,18 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Select the current sky when Naruto is active
+      - name: Update active theme sky banner
         env:
+          PROFILE_BIRTHDAY: ${{ vars.PROFILE_BIRTHDAY }}
           NARUTO_BIRTHDAY: ${{ vars.NARUTO_BIRTHDAY }}
         run: |
+          python3 scripts/avengers_banner.py
           python3 scripts/naruto_banner.py
-          git add assets/naruto/banner.svg
+          git add assets/avengers/banner.svg assets/naruto/banner.svg
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git commit -m "chore: change the Konoha sky"
+            git commit -m "chore: update skyline banner"
             git pull --rebase origin main
             git push origin HEAD:main
           fi
