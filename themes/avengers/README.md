@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 640px)" srcset="assets/avengers/record-small.svg" /><img src="assets/avengers/record.svg" alt="Chuỗi hiện tại 0 ngày, kỷ lục 6 ngày. Hoạt động 9/30 ngày." width="100%" /></picture>
+  <picture><source media="(max-width: 640px)" srcset="assets/avengers/record-small.svg" /><img src="assets/avengers/record.svg" alt="Chuỗi hiện tại 0 ngày, kỷ lục 6 ngày. Hoạt động 8/30 ngày." width="100%" /></picture>
 </p>
 
 <p align="center">
