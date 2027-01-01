@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 640px)" srcset="assets/naruto/record-small.svg" /><img src="assets/naruto/record.svg" alt="Chuỗi hiện tại 0 ngày, kỷ lục 6 ngày. Hoạt động 8/30 ngày." width="100%" /></picture>
+  <picture><source media="(max-width: 640px)" srcset="assets/naruto/record-small.svg" /><img src="assets/naruto/record.svg" alt="Chuỗi hiện tại 0 ngày, kỷ lục 6 ngày. Hoạt động 7/30 ngày." width="100%" /></picture>
 </p>
 
 <p align="center">
